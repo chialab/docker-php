@@ -382,4 +382,15 @@
 0374-add-GHSA-gr4f-test-for-7.1-and-older-no-zend_test-ex.patch
 0375-Add-NEWS-entries-from-8.2.36.patch
 0376-ext-soap-fix-DTD-node-being-matched-as-an-element.patch
-0377-fix-dtd_named_like_root-tests-for-8.0-and-older-use-.patch
+0377-missing-SKIPIF.patch
+0378-Fix-the-expected-output-of-the-GHSA-g665-fm4p-vhff-t.patch
+0379-Fix-GHSA-m8rr-4c36-8gq4-cast-the-d-value-check-to-un.patch
+0380-Fix-GHSA-hrwm-9436-5mv3-release-the-escaped-string-w.patch
+0381-Fix-GHSA-r6x9-5r99-36j7-for-7.1-and-older-release-wh.patch
+0382-Fix-bug-78793-for-7.1-and-older-maker-note-entries-p.patch
+0383-Fix-GHSA-r6x9-5r99-36j7-for-7.2-and-older-also-relea.patch
+0384-Fix-GHSA-r6x9-5r99-36j7-for-7.2-and-older-also-free-.patch
+# build: 0385-Backport-compatibility-changes-for-OpenSSL-4.0.patch
+# build: 0386-Fix-the-SSLv3-guards-for-OpenSSL-4.0.patch
+# build: 0387-Replace-the-fixed-version-TLS-methods-removed-in-Ope.patch
+0388-Adjust-the-openssl-tests-to-OpenSSL-4.0.patch
