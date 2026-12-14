@@ -6,7 +6,7 @@
 
 # chialab: deb.sury.org's patches for this version, from the Salsa commit of the build named in PHP_PATCHES.
 FROM scratch AS deb-patches
-ARG DEB_PATCHES=https://salsa.debian.org/php-team/php/-/archive/5ca7826a48a400914cc0ade90f625b7d26fe9220/php-5ca7826a48a400914cc0ade90f625b7d26fe9220.tar.gz?path=debian/patches
+ARG DEB_PATCHES=https://salsa.debian.org/php-team/php/-/archive/c7877461e3fb614a2ee8a86cc3651526465175ca/php-c7877461e3fb614a2ee8a86cc3651526465175ca.tar.gz?path=debian/patches
 ADD --unpack=true $DEB_PATCHES /
 
 FROM debian:bullseye-slim
@@ -168,8 +168,8 @@ ARG DOCKER_PHP_SCRIPTS=https://raw.githubusercontent.com/docker-library/php/1361
 ADD --chmod=755 $DOCKER_PHP_SCRIPTS/docker-php-source /usr/local/bin/
 
 # chialab: security backports for this EOL version (see eol/patches).
-ENV PHP_PATCHES="deb.sury.org-7.4.33-38"
-LABEL it.chialab.php.patches="deb.sury.org-7.4.33-38"
+ENV PHP_PATCHES="deb.sury.org-7.4.33-42"
+LABEL it.chialab.php.patches="deb.sury.org-7.4.33-42"
 RUN --mount=type=bind,from=deb-patches,target=/usr/src/deb-patches \
 	--mount=type=bind,from=patches,source=series.7.4,target=/usr/src/php-series \
 	--mount=type=bind,from=patches,source=docker-php-source-patch,target=/usr/local/bin/docker-php-source-patch \
