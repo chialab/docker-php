@@ -191,4 +191,11 @@
 0183-fix-GH-24046-test-for-8.0-no-Tester-expectNoLogPatte.patch
 0184-Add-NEWS-entries-from-8.2.36.patch
 0185-ext-soap-fix-DTD-node-being-matched-as-an-element.patch
-0186-fix-dtd_named_like_root-tests-for-8.0-and-older-use-.patch
+0186-temporarily-mark-new-test-as-XFAIL.patch
+0187-missing-SKIPIF.patch
+0188-Fix-GHSA-m8rr-4c36-8gq4-cast-the-d-value-check-to-un.patch
+0189-Fix-GHSA-hrwm-9436-5mv3-release-the-escaped-string-w.patch
+0190-Ensure-that-type-widening-converges.patch
+# build: 0191-Backport-compatibility-changes-for-OpenSSL-4.0.patch
+# build: 0192-Fix-the-SSLv3-guards-for-OpenSSL-4.0.patch
+0193-Adjust-the-openssl-tests-to-OpenSSL-4.0.patch
