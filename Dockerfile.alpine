@@ -22,7 +22,6 @@ RUN retry() { for i in 1 2 3; do "$@" && return; sleep 10; done; return 1; }; \
       bcmath \
       bz2 \
       calendar \
-      event \
       exif \
       gd \
       gettext \
@@ -41,9 +40,12 @@ RUN retry() { for i in 1 2 3; do "$@" && return; sleep 10; done; return 1; }; \
       xsl \
       zip \
     " \
+    # event 4 requires PHP 8.1, and install-php-extensions doesn't pick an older release for us.
     && case "$PHP_VERSION" in \
-      5.6.*) PHP_EXTENSIONS="$PHP_EXTENSIONS mcrypt mysql";; \
-      7.0.*|7.1.*) PHP_EXTENSIONS="$PHP_EXTENSIONS mcrypt";; \
+      5.6.*) PHP_EXTENSIONS="$PHP_EXTENSIONS event-3.2.0 mcrypt mysql";; \
+      7.0.*|7.1.*) PHP_EXTENSIONS="$PHP_EXTENSIONS event-3.2.0 mcrypt";; \
+      7.*|8.0.*) PHP_EXTENSIONS="$PHP_EXTENSIONS event-3.2.0";; \
+      *) PHP_EXTENSIONS="$PHP_EXTENSIONS event";; \
     esac \
     && retry install-php-extensions $PHP_EXTENSIONS \
     && if command -v a2enmod; then a2enmod rewrite; fi
